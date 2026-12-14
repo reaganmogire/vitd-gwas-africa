@@ -6,7 +6,7 @@ The study is a genome-wide association study (GWAS) of 25-hydroxyvitamin D (25(O
 
 ## Data
 - **Analysis dataset** (de-identified, no genotypes) and **codebook**: deposited in the KEMRI-Wellcome Trust Research Programme data repository, with restricted access. Requests go to the Data Governance Committee (cgmrc@kemri-wellcome.org). The codebook is also in [`docs/`](docs/Codebook_vitd_analysis_dataset.xlsx).
-- **GWAS summary statistics**: GWAS Catalog, accessions GCST90924466 to GCST90924477.
+- **GWAS summary statistics**: GWAS Catalog, accessions GCST91006275 to GCST91006288.
 - **Source data** for the figures: Supplementary Data of the paper.
 - Genotype data are not shared here and are available to approved researchers through the same committee.
 
