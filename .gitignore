@@ -1,0 +1,17 @@
+# Never commit data, results or identifiers
+data/
+data_controlled/
+input/
+output/
+deposit/
+*.csv
+*.xlsx
+!docs/*.xlsx
+*.gz
+*.pdb
+*.json
+*id_key*
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
